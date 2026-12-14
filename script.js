@@ -4,12 +4,16 @@ $(document).ready(async function () {
     $('.rules').hide();
     $('.menu').hide();
     $('.gallery').hide();
-    
-    // dropdown menu
-        // based on location, pick menu
-    const menu = await loadJson("./Kapolei.json");
-        // Do something with "text"
-    console.log(menu)
+    console.log("Status:", response.status);
+    console.log("URL:", response.url);
+
+    const response = await fetch("./Kapolei.json");
+
+    console.log("Status:", response.status);
+    console.log("URL:", response.url);
+
+    const menu = await response.json();
+    console.log("Menu:", menu);
     
     // RENDER FUNCTIONS
 
