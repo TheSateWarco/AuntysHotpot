@@ -1,19 +1,11 @@
-$(document).ready(async function () {
+$(document).ready(function () {
     // Initial visibility states
     $('.abt').show();
     $('.rules').hide();
     $('.menu').hide();
     $('.gallery').hide();
-    console.log("Status:", response.status);
-    console.log("URL:", response.url);
-
-    const response = await fetch("./Kapolei.json");
-
-    console.log("Status:", response.status);
-    console.log("URL:", response.url);
-
-    const menu = await response.json();
-    console.log("Menu:", menu);
+    filename = "./Kapolei.json"
+    loadMenu(filename);
     
     // RENDER FUNCTIONS
 
@@ -86,4 +78,8 @@ async function loadJson(file) {
     console.error('Failed to load JSON:', error);
   }
 }
-
+async function init(filename) {
+    const menu = await loadJson("filename");
+    if (!menu) return;
+    console.log(menu);
+}
