@@ -24,7 +24,7 @@ button{
 }
 
 body{
-    background-color:#FFFFED;
+    background-color:#FFF9DD;
 }
 
 
@@ -99,7 +99,7 @@ body{
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #FFF9DD;
+    background-color: #e8d8b0;
     color: black;
     padding: 30px;
     border-radius: 10px;
