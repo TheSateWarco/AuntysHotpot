@@ -39,7 +39,7 @@ body{
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #FFF9DD;
+    background-color: #e8d8b0;
     padding: 10px;
     border-radius: 20px;
     margin: 10px;
@@ -99,7 +99,7 @@ body{
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #e8d8b0;
+    background-color: #FFF9DD;
     color: black;
     padding: 30px;
     border-radius: 10px;
@@ -113,7 +113,7 @@ body{
     flex-direction: column;
     align-items: center;
     background-color: #7a3131;
-    color: #FFFFED;
+    color: #FFF9DD;
     padding: 10px;
     border-radius: 10px;
     margin: 15px;
