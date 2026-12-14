@@ -1,0 +1,32 @@
+{
+    "BrothBases": 
+    {
+        "beef": ["Regular", "Spicy (Level 1 - 3)"," Vietnamese Spicy & Sour", "Shoyu", "Kimchi", "Pho", "Tomato"],
+        "chicken": ["Lemongrass", "Regular", "Chef's Special Garlic", "Pumpkin"],
+        "seafood": ["Regular", "Herbal", "Miso", "House Special", "Curry"],
+        "pork": ["Tonkotsu"],
+        "vegetable": ["House Special", "Regular"]
+    },
+
+    "Protein": 
+    {
+    "free": ["Toro Beef", "Beef Brisket", "Pork Belly", "Chicken", "Pork Shoulder"],
+    "ExtraItem": ["Beef Tongue", "Ribeye", "American Wagyu"],
+    "ExtraCost": [4, 8, 12]
+    
+    },
+
+    "Ingredients": 
+    {
+    "Noodles": ["Udon", "Rice Noodles", "Instant Ramen Noodles"],
+    "Vegetables": ["Broccoli", "Bok Choy", "Spinach"],
+    "Other": ["Boiled Eggs", "Dumplings"]
+    },
+    "Appetizers": 
+    {
+        "LunchDinner": ["French Fries", "Spring Roll", "Gyoza"],
+        "Dinner": ["Beef & Cheese Gau Gee", "Salt & Pepper Chicken", "Pork Chop"],
+        "AddOn" : ["Salt & Pepper Shrimp", "Calamari"],
+        "Cost": [7.99, 9.99]
+    }
+}

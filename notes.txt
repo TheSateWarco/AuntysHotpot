@@ -1,0 +1,20 @@
+	- Contact (just number)
+	- Socials
+	- Pictures?
+    - Menus based on location
+        - soup bases
+            - beef
+            - chicken
+            - seafood
+            _ pork
+            - vegetable
+        - protein
+            - free
+            - per order
+        - ingredients
+        - appetizers
+            - lunch and dinner
+            - dinner only
+            - money
+    - rules
+    - abt us 
