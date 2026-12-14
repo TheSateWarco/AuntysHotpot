@@ -1,11 +1,12 @@
+
+let menu;
 $(document).ready(function () {
     // Initial visibility states
     $('.abt').show();
     $('.rules').hide();
     $('.menu').hide();
     $('.gallery').hide();
-    filename = "./Kapolei.json"
-    loadMenu(filename);
+    loadMenu("./Kapolei.json");
     
     // RENDER FUNCTIONS
 
@@ -48,7 +49,7 @@ $(document).ready(function () {
 
     // button Menu
     $('.menuBtn').click(function () {
-        renderProjectCard(menu.BrothBases)
+        if (menu) renderProjectCard(menu.BrothBases);
         $('.locations').hide();
         $('.rules').hide();
         $('.menu').show();
@@ -78,8 +79,8 @@ async function loadJson(file) {
     console.error('Failed to load JSON:', error);
   }
 }
-async function init(filename) {
-    const menu = await loadJson("filename");
+async function loadMenu(filename) {
+    menu = await loadJson(filename);
     if (!menu) return;
     console.log(menu);
 }
