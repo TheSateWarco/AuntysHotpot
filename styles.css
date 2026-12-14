@@ -18,6 +18,7 @@ header{
 button{
     width: 70px;
     height: 35px;
+    color: black;
     background-color: #e8d8b0;
     border-color: rgb(232, 203, 107);
     border-radius: 10px;
