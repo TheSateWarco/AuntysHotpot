@@ -7,13 +7,7 @@ $(document).ready(async function () {
     
     // dropdown menu
         // based on location, pick menu
-    const response = await fetch("./kapolei.json");
-
-    console.log("Status:", response.status);
-    console.log("URL:", response.url);
-
-    const menu = await response.json();
-
+    const menu = await loadJson("./Kapolei.json");
         // Do something with "text"
     console.log(menu)
     
