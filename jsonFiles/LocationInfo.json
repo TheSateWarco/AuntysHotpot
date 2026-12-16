@@ -1,0 +1,31 @@
+{
+    "Kapolei":
+    {
+        "place": "Kapolei - Oahu",
+        "image": "kapolei.jpg",
+        "imageAlt": "Map of Kapolei Location",
+        "address":
+        [
+            "Kapolei Pkwy",
+            "Ste 426",
+            "Kapolei, HI 96707"
+        ],
+        "contact": "(808) 726-6935",
+        "hours":"12:00 PM - 8:00 PM",
+        "prices": 
+        {
+            "weekday": 
+                {
+                    "time": 15,
+                    "kidPrice": [12.99, 14.99],
+                    "adultPrice": [29.99, 39.99]
+                },
+            "weekend": 
+                {
+                    "time": -1,
+                    "kidPrice": [14.99],
+                    "adultPrice": [39.99]
+                }
+        }
+    }
+}
